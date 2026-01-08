@@ -1,0 +1,54 @@
+{
+  "agent_name": "Email Composer Agent",
+  "agent_id": "695fd0de566bcffb7aeba9b2",
+  "agent_purpose": "assistant",
+  "description": "Response schema for Email Composer Agent that sends emails via Gmail integration",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "email_sent": "boolean",
+      "recipient": "string",
+      "subject": "string",
+      "message_id": "null",
+      "timestamp": "string",
+      "error_details": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "email_sent": false,
+      "recipient": "",
+      "subject": "",
+      "message_id": null,
+      "timestamp": "2024-06-13T08:23:04.033Z",
+      "error_details": "No email composition request detected. Please provide the recipient email, subject, and body to compose and send an email."
+    },
+    "metadata": {
+      "agent_name": "Email Composer Agent",
+      "timestamp": "2024-06-13T08:23:04.033Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T15:44:38.217571",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "email_sent": false,
+      "recipient": "",
+      "subject": "",
+      "message_id": null,
+      "timestamp": "2024-06-13T08:23:04.033Z",
+      "error_details": "No email composition request detected. Please provide the recipient email, subject, and body to compose and send an email."
+    },
+    "metadata": {
+      "agent_name": "Email Composer Agent",
+      "timestamp": "2024-06-13T08:23:04.033Z"
+    }
+  }
+}
